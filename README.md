@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | **내 할 일 · 캘린더** | `.../incident-record/app/` | 투두 리스트 + 캘린더 + 디데이 (아래 문서) |
 
+저장소 루트(`.../incident-record/`)로 들어오면 앱으로 넘어갑니다.
 
 ---
 
@@ -200,10 +201,13 @@ python3 -m http.server 8000
 
 `file://`로 바로 열면 ES 모듈과 서비스 워커가 막히니 위처럼 간단한 서버로 여세요.
 
-### 앱을 저장소 루트 주소로 옮기고 싶다면
+### 짧은 주소
 
-`app/` 안의 파일을 루트로 옮기고 기존 `index.html`을 다른 이름
-(예: `old.html`)으로 바꾸면 `.../incident-record/` 주소로 바로 열립니다.
+루트 `index.html`이 `app/`으로 넘겨주므로, 아래 주소로도 바로 열립니다.
+
+```
+https://hamsterloversclub.github.io/incident-record/
+```
 
 ---
 
